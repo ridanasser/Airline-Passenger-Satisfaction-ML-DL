@@ -101,4 +101,4 @@ Ensure that the preprocessing steps applied during model training are also appli
 ![Comparison Learning Curve](plots/comparison_LC.png)
 
 ## Acknowledgements and References
-This project is a course project. Report authors: Lynn Didi & Rida Nasser. Special thanks to ChatGPT for assistance.
+This project is a course project. Report authors: Lynn Didi & Rida Nasser.
